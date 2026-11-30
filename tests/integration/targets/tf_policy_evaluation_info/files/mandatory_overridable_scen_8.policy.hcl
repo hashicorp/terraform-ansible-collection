@@ -1,4 +1,4 @@
-# Copyright (c) HashiCorp, Inc.
+# Copyright IBM Corp. 2025, 2026
 # SPDX-License-Identifier: BUSL-1.1
 # =============================================================================
 # mandatory_overridable_scen_8 — resource_policy with enforcement_level =

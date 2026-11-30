@@ -1,3 +1,5 @@
+# Copyright IBM Corp. 2025, 2026
+
 ---
 # Offline integration test for the plan_guard filter / plan_safe test plugins.
 # No API or cloud credentials needed - it feeds a canned plan_analyze-shaped fact
